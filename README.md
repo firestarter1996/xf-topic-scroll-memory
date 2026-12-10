@@ -2,6 +2,10 @@
 
 A Nagram XF plugin that keeps your place in every forum topic. Stock XF remembers where you were when you leave a chat from the chat list, but switching topics with the topic tabs throws that away: going back to a topic always lands at the bottom or the first unread message. With this plugin, a topic you switch back to opens exactly where you left it, down to the pixel.
 
+## Now part of Topics
+
+Since 12-10-2026 this plugin lives inside the **Topics** plugin in Nagram XF, with its own on and off switch in that plugin's settings. Every setting carried over.
+
 ## Install
 
 1. Download `topic_scroll_memory.plugin` from the latest release.
